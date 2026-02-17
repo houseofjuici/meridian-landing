@@ -2,8 +2,8 @@
 import '../styles/global.css'
 
 const meta = {
-  title: 'Meridian – Thoughtful Software',
-  description: 'Five tools. One philosophy. No tracking.',
+  title: 'Meridian – Five Apps. One Philosophy.',
+  description: 'An app house building privacy-first software. No tracking. No ads.',
 }
 
 const { title, description } = meta
@@ -40,6 +40,7 @@ const { title, description } = meta
 								<circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="1.5" />
 								<circle cx="20" cy="20" r="5" fill="currentColor" />
 							</svg>
+							<span>Meridian</span>
 						</div>
 						<nav class="nav">
 							<a href="#apps" class="nav-link">Apps</a>
@@ -55,15 +56,16 @@ const { title, description } = meta
 				<div class="container">
 					<div class="hero-content">
 						<h1 class="hero-title">
-							Thoughtful<br />software.
+							An app house.<br />
+							Five products.
 						</h1>
 						<p class="hero-subtitle">
-							Five tools designed with care.<br />
-							No tracking. No ads. Just great experiences.
+							Privacy-first software. No tracking. No ads.<br />
+							Thoughtfully designed tools that respect you.
 						</p>
 						<div class="hero-cta">
 							<a href="#apps" class="button button-primary">
-								Explore
+								Explore Apps
 							</a>
 						</div>
 					</div>
@@ -79,7 +81,9 @@ const { title, description } = meta
 							<div class="app-content">
 								<h3 class="app-title">Outfit Scanner</h3>
 								<p class="app-description">AI-powered fashion discovery. Upload any outfit. Find affordable pieces.</p>
-								<a href="https://github.com/houseofjuici/outfit-scanner" target="_blank" rel="noopener" class="app-link">View →</a>
+								<div class="app-links">
+									<a href="https://github.com/houseofjuici/outfit-scanner" target="_blank" rel="noopener" class="app-link">GitHub →</a>
+								</div>
 							</div>
 						</div>
 
@@ -88,7 +92,9 @@ const { title, description } = meta
 							<div class="app-content">
 								<h3 class="app-title">Micro Date Matcher</h3>
 								<p class="app-description">Coffee dates, simplified. Swipe on potential matches. Meet for 30 minutes.</p>
-								<a href="https://github.com/houseofjuici/micro-date-matcher" target="_blank" rel="noopener" class="app-link">View →</a>
+								<div class="app-links">
+									<a href="https://github.com/houseofjuici/micro-date-matcher" target="_blank" rel="noopener" class="app-link">GitHub →</a>
+								</div>
 							</div>
 						</div>
 
@@ -97,7 +103,9 @@ const { title, description } = meta
 							<div class="app-content">
 								<h3 class="app-title">TikTok Trend Decoder</h3>
 								<p class="app-description">Real-time trend analysis. Detect what's viral before it breaks.</p>
-								<a href="https://github.com/houseofjuici/tiktok-trend-decoder" target="_blank" rel="noopener" class="app-link">View →</a>
+								<div class="app-links">
+									<a href="https://github.com/houseofjuici/tiktok-trend-decoder" target="_blank" rel="noopener" class="app-link">GitHub →</a>
+								</div>
 							</div>
 						</div>
 
@@ -106,7 +114,9 @@ const { title, description } = meta
 							<div class="app-content">
 								<h3 class="app-title">Vent to Delete</h3>
 								<p class="app-description">Ephemeral conversations. Messages vanish after 24 hours.</p>
-								<a href="https://github.com/houseofjuici/vent-to-delete" target="_blank" rel="noopener" class="app-link">View →</a>
+								<div class="app-links">
+									<a href="https://github.com/houseofjuici/vent-to-delete" target="_blank" rel="noopener" class="app-link">GitHub →</a>
+								</div>
 							</div>
 						</div>
 
@@ -115,7 +125,9 @@ const { title, description } = meta
 							<div class="app-content">
 								<h3 class="app-title">Blind Spot Companion</h3>
 								<p class="app-description">Pattern detection for personal blind spots. AI-powered self-awareness.</p>
-								<a href="https://github.com/houseofjuici/blind-spot-companion" target="_blank" rel="noopener" class="app-link">View →</a>
+								<div class="app-links">
+									<a href="https://github.com/houseofjuici/blind-spot-companion" target="_blank" rel="noopener" class="app-link">GitHub →</a>
+								</div>
 							</div>
 						</div>
 					</div>
@@ -159,7 +171,7 @@ const { title, description } = meta
 								<circle cx="20" cy="20" r="5" fill="currentColor" />
 							</svg>
 						</div>
-						<p class="footer-text">© 2026 Meridian. Built with care.</p>
+						<p class="footer-text">© 2026 Meridian App House. Built with care.</p>
 					</div>
 				</div>
 			</footer>
@@ -325,16 +337,6 @@ const { title, description } = meta
 		background: var(--color-accent-hover);
 	}
 
-	.button-secondary {
-		background: transparent;
-		color: var(--color-accent);
-		border: 1px solid var(--color-accent);
-	}
-
-	.button-secondary:hover {
-		background: rgba(0, 102, 204, 0.1);
-	}
-
 	/* Apps Section */
 	.apps-section {
 		padding: var(--spacing-2xl) 0;
@@ -379,6 +381,12 @@ const { title, description } = meta
 		color: var(--color-text-secondary);
 		font-weight: var(--font-weight-light);
 		max-width: 520px;
+	}
+
+	.app-links {
+		display: flex;
+		gap: var(--spacing-sm);
+		margin-top: var(--spacing-xs);
 	}
 
 	.app-link {
