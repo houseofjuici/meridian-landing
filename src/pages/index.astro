@@ -2,8 +2,8 @@
 import '../styles/global.css'
 
 const meta = {
-  title: 'Meridian – Software That Respects You',
-  description: 'Beautiful, privacy-first tools. No tracking. No ads. Just great software.',
+  title: 'Meridian – Thoughtful Software',
+  description: 'Five tools. One philosophy. No tracking.',
 }
 
 const { title, description } = meta
@@ -25,6 +25,9 @@ const { title, description } = meta
 		<meta name="twitter:title" content={title} />
 		<meta name="twitter:description" content={description} />
 		<meta name="twitter:image" content="/og-image.jpg" />
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 	</head>
 	<body>
 		<div class="page">
@@ -33,17 +36,15 @@ const { title, description } = meta
 				<div class="container">
 					<div class="header-content">
 						<div class="logo">
-							<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-								<circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="2" />
-								<circle cx="20" cy="20" r="6" fill="currentColor" />
+							<svg width="32" height="32" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+								<circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="1.5" />
+								<circle cx="20" cy="20" r="5" fill="currentColor" />
 							</svg>
-							<span>Meridian</span>
 						</div>
 						<nav class="nav">
 							<a href="#apps" class="nav-link">Apps</a>
-							<a href="#about" class="nav-link">About</a>
-							<a href="#pricing" class="nav-link">Pricing</a>
-							<a href="https://github.com/meridian-apps" target="_blank" rel="noopener" class="nav-link">GitHub</a>
+							<a href="#philosophy" class="nav-link">Philosophy</a>
+							<a href="https://github.com/houseofjuici" target="_blank" rel="noopener" class="nav-link">GitHub</a>
 						</nav>
 					</div>
 				</div>
@@ -53,269 +54,97 @@ const { title, description } = meta
 			<section class="hero">
 				<div class="container">
 					<div class="hero-content">
-						<div class="hero-text">
-							<h1 class="hero-title">
-								Software that<br />
-								<span class="highlight">respects you</span>
-							</h1>
-							<p class="hero-subtitle">
-								Beautiful tools. No tracking. No bullshit.<br />
-								Privacy-first software that doesn't treat you like the product.
-							</p>
-							<div class="hero-cta">
-								<a href="#apps" class="button button-primary">
-									Explore Apps
-								</a>
-								<a href="#about" class="button button-secondary">
-									Read Manifesto
-								</a>
-							</div>
-						</div>
-						<div class="hero-visual">
-							<div class="hero-cards">
-								<div class="hero-card hero-card-1">
-									<div class="card-icon">🛍️</div>
-									<div class="card-title">Outfit Scanner</div>
-								</div>
-								<div class="hero-card hero-card-2">
-									<div class="card-icon">☕</div>
-									<div class="card-title">Micro-Date Matcher</div>
-								</div>
-								<div class="hero-card hero-card-3">
-									<div class="card-icon">📱</div>
-									<div class="card-title">Trend Decoder</div>
-								</div>
-								<div class="hero-card hero-card-4">
-									<div class="card-icon">💬</div>
-									<div class="card-title">Vent to Delete</div>
-								</div>
-								<div class="hero-card hero-card-5">
-									<div class="card-icon">🔮</div>
-									<div class="card-title">Blind Spot</div>
-								</div>
-							</div>
+						<h1 class="hero-title">
+							Thoughtful<br />software.
+						</h1>
+						<p class="hero-subtitle">
+							Five tools designed with care.<br />
+							No tracking. No ads. Just great experiences.
+						</p>
+						<div class="hero-cta">
+							<a href="#apps" class="button button-primary">
+								Explore
+							</a>
 						</div>
 					</div>
 				</div>
 			</section>
 
-			<!-- App Showcase Section -->
+			<!-- Apps Section -->
 			<section id="apps" class="apps-section">
 				<div class="container">
-					<h2 class="section-title">Five Tools. One Philosophy.</h2>
-					<p class="section-subtitle">
-						Each app is designed with privacy, simplicity, and beauty in mind.
-					</p>
-
 					<div class="apps-grid">
-						<div class="app-card">
-							<div class="app-icon">🛍️</div>
-							<h3 class="app-title">Outfit Scanner</h3>
-							<p class="app-description">
-								Upload an outfit photo and we'll find affordable products. AI-powered fashion detection.
-							</p>
-							<div class="app-tech">
-								<span class="tech-tag">TensorFlow.js</span>
-								<span class="tech-tag">Next.js</span>
+						<div class="app-item">
+							<div class="app-number">01</div>
+							<div class="app-content">
+								<h3 class="app-title">Outfit Scanner</h3>
+								<p class="app-description">AI-powered fashion discovery. Upload any outfit. Find affordable pieces.</p>
+								<a href="https://github.com/houseofjuici/outfit-scanner" target="_blank" rel="noopener" class="app-link">View →</a>
 							</div>
 						</div>
 
-						<div class="app-card">
-							<div class="app-icon">☕</div>
-							<h3 class="app-title">Micro-Date Matcher</h3>
-							<p class="app-description">
-								Coffee date Tinder. Swipe left/right on potential coffee matches. Meet for 30 minutes.
-							</p>
-							<div class="app-tech">
-								<span class="tech-tag">Supabase</span>
-								<span class="tech-tag">Next.js</span>
+						<div class="app-item">
+							<div class="app-number">02</div>
+							<div class="app-content">
+								<h3 class="app-title">Micro Date Matcher</h3>
+								<p class="app-description">Coffee dates, simplified. Swipe on potential matches. Meet for 30 minutes.</p>
+								<a href="https://github.com/houseofjuici/micro-date-matcher" target="_blank" rel="noopener" class="app-link">View →</a>
 							</div>
 						</div>
 
-						<div class="app-card">
-							<div class="app-icon">📱</div>
-							<h3 class="app-title">TikTok Trend Decoder</h3>
-							<p class="app-description">
-								Analyze TikTok trends in real-time. Detect what's viral before it's mainstream.
-							</p>
-							<div class="app-tech">
-								<span class="tech-tag">SQLite</span>
-								<span class="tech-tag">Next.js</span>
+						<div class="app-item">
+							<div class="app-number">03</div>
+							<div class="app-content">
+								<h3 class="app-title">TikTok Trend Decoder</h3>
+								<p class="app-description">Real-time trend analysis. Detect what's viral before it breaks.</p>
+								<a href="https://github.com/houseofjuici/tiktok-trend-decoder" target="_blank" rel="noopener" class="app-link">View →</a>
 							</div>
 						</div>
 
-						<div class="app-card">
-							<div class="app-icon">💬</div>
-							<h3 class="app-title">Vent to Delete</h3>
-							<p class="app-description">
-								Ephemeral chat rooms. Messages disappear after 24 hours. Say what you need to say.
-							</p>
-							<div class="app-tech">
-								<span class="tech-tag">Socket.io</span>
-								<span class="tech-tag">Redis</span>
+						<div class="app-item">
+							<div class="app-number">04</div>
+							<div class="app-content">
+								<h3 class="app-title">Vent to Delete</h3>
+								<p class="app-description">Ephemeral conversations. Messages vanish after 24 hours.</p>
+								<a href="https://github.com/houseofjuici/vent-to-delete" target="_blank" rel="noopener" class="app-link">View →</a>
 							</div>
 						</div>
 
-						<div class="app-card">
-							<div class="app-icon">🔮</div>
-							<h3 class="app-title">Blind Spot Companion</h3>
-							<p class="app-description">
-								Pattern detection for personal blind spots. AI-powered self-awareness tool.
-							</p>
-							<div class="app-tech">
-								<span class="tech-tag">SQLite</span>
-								<span class="tech-tag">Express</span>
+						<div class="app-item">
+							<div class="app-number">05</div>
+							<div class="app-content">
+								<h3 class="app-title">Blind Spot Companion</h3>
+								<p class="app-description">Pattern detection for personal blind spots. AI-powered self-awareness.</p>
+								<a href="https://github.com/houseofjuici/blind-spot-companion" target="_blank" rel="noopener" class="app-link">View →</a>
 							</div>
 						</div>
 					</div>
 				</div>
 			</section>
 
-			<!-- Manifesto Section -->
-			<section id="about" class="manifesto-section">
+			<!-- Philosophy Section -->
+			<section id="philosophy" class="philosophy-section">
 				<div class="container">
-					<div class="manifesto-content">
-						<h2 class="manifesto-title">What We Believe</h2>
-						<div class="manifesto-list">
-							<div class="manifesto-item">
-								<div class="manifesto-icon">🔒</div>
-								<h3>Privacy is Not a Feature</h3>
-								<p>It's the foundation. We don't track you. We don't sell your data. We don't show ads.</p>
+					<div class="philosophy-content">
+						<h2 class="philosophy-title">Philosophy</h2>
+						<div class="philosophy-list">
+							<div class="philosophy-item">
+								<h3>Privacy is foundational.</h3>
+								<p>We don't track. We don't sell data. We don't show ads.</p>
 							</div>
-							<div class="manifesto-item">
-								<div class="manifesto-icon">💎</div>
-								<h3>Beauty Matters</h3>
-								<p>Warm minimalism. Intentional design. Every pixel earns its place.</p>
+							<div class="philosophy-item">
+								<h3>Design matters.</h3>
+								<p>Minimal. Intentional. Every pixel earns its place.</p>
 							</div>
-							<div class="manifesto-item">
-								<div class="manifesto-icon">⚡</div>
-								<h3>Speed is Essential</h3>
-								<p>Fast loading. Instant interactions. No bloat. No waiting.</p>
+							<div class="philosophy-item">
+								<h3>Open by default.</h3>
+								<p>Open source. Transparent. You can see everything.</p>
 							</div>
-							<div class="manifesto-item">
-								<div class="manifesto-icon">🔓</div>
-								<h3>Open by Default</h3>
-								<p>Open source. Transparent. You can see how everything works.</p>
+							<div class="philosophy-item">
+								<h3>Sustainable economics.</h3>
+								<p>One-time payments. No VC pressure. No growth hacks.</p>
 							</div>
 						</div>
-					</div>
-				</div>
-			</section>
-
-			<!-- Pricing Section -->
-			<section id="pricing" class="pricing-section">
-				<div class="container">
-					<h2 class="section-title">Simple, Honest Pricing</h2>
-					<p class="section-subtitle">
-						Pay once, own forever. No subscriptions unless the app is an ongoing service.
-					</p>
-
-					<div class="pricing-grid">
-						<div class="pricing-card pricing-card-free">
-							<div class="pricing-header">
-								<h3 class="pricing-title">Free</h3>
-								<div class="pricing-price">$0</div>
-								<p class="pricing-description">Core functionality, no limits</p>
-							</div>
-							<ul class="pricing-features">
-								<li>✓ All core features</li>
-								<li>✓ Community support</li>
-								<li>✓ Open source code</li>
-								<li>✓ Privacy guaranteed</li>
-							</ul>
-							<a href="#apps" class="button button-secondary button-full">Get Started</a>
-						</div>
-
-						<div class="pricing-card pricing-card-premium">
-							<div class="pricing-badge">Most Popular</div>
-							<div class="pricing-header">
-								<h3 class="pricing-title">Premium</h3>
-								<div class="pricing-price">$9-19</div>
-								<p class="pricing-description">One-time payment, own forever</p>
-							</div>
-							<ul class="pricing-features">
-								<li>✓ Everything in Free</li>
-								<li>✓ Advanced features</li>
-								<li>✓ Export data (JSON, CSV)</li>
-								<li>✓ Custom themes & shortcuts</li>
-								<li>✓ Priority support</li>
-								<li>✓ Early access to new features</li>
-							</ul>
-							<a href="#apps" class="button button-primary button-full">Upgrade</a>
-						</div>
-
-						<div class="pricing-card pricing-card-team">
-							<div class="pricing-header">
-								<h3 class="pricing-title">Team</h3>
-								<div class="pricing-price">$3-5/mo</div>
-								<p class="pricing-description">For ongoing services</p>
-							</div>
-							<ul class="pricing-features">
-								<li>✓ Everything in Premium</li>
-								<li>✓ Multi-user collaboration</li>
-								<li>✓ Admin dashboard</li>
-								<li>✓ Priority support</li>
-								<li>✓ Custom integrations</li>
-							</ul>
-							<a href="mailto:hello@meridian-apps.com" class="button button-secondary button-full">Contact Us</a>
-						</div>
-					</div>
-
-					<div class="pricing-transparency">
-						<p>
-							<strong>Where your money goes:</strong> 100% funds development. No VCs. No growth hacks. Just sustainable software.
-						</p>
-					</div>
-				</div>
-			</section>
-
-			<!-- Comparison Section -->
-			<section class="comparison-section">
-				<div class="container">
-					<h2 class="section-title">How We Compare</h2>
-					<div class="comparison-table">
-						<table>
-							<thead>
-								<tr>
-									<th></th>
-									<th>Meridian</th>
-									<th>Big Tech</th>
-									<th>Indie Devs</th>
-								</tr>
-							</thead>
-							<tbody>
-								<tr>
-									<td class="criterion">Privacy</td>
-									<td class="meridian">✓ No tracking</td>
-									<td class="big-tech">✗ Data harvesting</td>
-									<td class="indie">✓ Mostly</td>
-								</tr>
-								<tr>
-									<td class="criterion">Design Quality</td>
-									<td class="meridian">✓ Premium</td>
-									<td class="big-tech">✗ Inconsistent</td>
-									<td class="indie">~ Varies</td>
-								</tr>
-								<tr>
-									<td class="criterion">Business Model</td>
-									<td class="meridian">✓ Transparent</td>
-									<td class="big-tech">✗ Ad-driven</td>
-									<td class="indie">~ Unknown</td>
-								</tr>
-								<tr>
-									<td class="criterion">Speed of Updates</td>
-									<td class="meridian">✓ Fast</td>
-									<td class="big-tech">✓ Fast</td>
-									<td class="indie">✗ Slow</td>
-								</tr>
-								<tr>
-									<td class="criterion">Open Source</td>
-									<td class="meridian">✓ Yes (MIT)</td>
-									<td class="big-tech">✗ No</td>
-									<td class="indie">~ Sometimes</td>
-								</tr>
-							</tbody>
-						</table>
 					</div>
 				</div>
 			</section>
@@ -324,42 +153,338 @@ const { title, description } = meta
 			<footer class="footer">
 				<div class="container">
 					<div class="footer-content">
-						<div class="footer-brand">
-							<div class="logo">
-								<svg width="24" height="24" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-									<circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="2" />
-									<circle cx="20" cy="20" r="6" fill="currentColor" />
-								</svg>
-								<span>Meridian</span>
-							</div>
-							<p class="footer-tagline">Built with care. Used with trust.</p>
+						<div class="footer-logo">
+							<svg width="24" height="24" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+								<circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="1.5" />
+								<circle cx="20" cy="20" r="5" fill="currentColor" />
+							</svg>
 						</div>
-						<div class="footer-links">
-							<div class="footer-column">
-								<h4>Product</h4>
-								<a href="#apps">Apps</a>
-								<a href="#pricing">Pricing</a>
-								<a href="https://github.com/meridian-apps">GitHub</a>
-							</div>
-							<div class="footer-column">
-								<h4>Company</h4>
-								<a href="#about">About</a>
-								<a href="#">Privacy Policy</a>
-								<a href="#">Terms of Service</a>
-							</div>
-							<div class="footer-column">
-								<h4>Connect</h4>
-								<a href="https://twitter.com/meridianapps" target="_blank" rel="noopener">Twitter</a>
-								<a href="https://discord.gg/meridian" target="_blank" rel="noopener">Discord</a>
-								<a href="mailto:hello@meridian-apps.com">Email</a>
-							</div>
-						</div>
-					</div>
-					<div class="footer-bottom">
-						<p>© 2026 Meridian. MIT License. Built with Astro.</p>
+						<p class="footer-text">© 2026 Meridian. Built with care.</p>
 					</div>
 				</div>
 			</footer>
 		</div>
 	</body>
 </html>
+
+<style is:global>
+	@import '../styles/global.css';
+
+	/* Johnny Ive Design System */
+	:root {
+		--color-bg: #ffffff;
+		--color-text: #1d1d1f;
+		--color-text-secondary: #86868b;
+		--color-border: #e5e5e7;
+		--color-accent: #0066cc;
+		--color-accent-hover: #0052a3;
+
+		--font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+		--font-weight-light: 300;
+		--font-weight-regular: 400;
+		--font-weight-medium: 500;
+		--font-weight-semibold: 600;
+
+		--spacing-xs: 8px;
+		--spacing-sm: 16px;
+		--spacing-md: 24px;
+		--spacing-lg: 40px;
+		--spacing-xl: 64px;
+		--spacing-2xl: 120px;
+
+		--border-radius: 12px;
+		--transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+	}
+
+	* {
+		margin: 0;
+		padding: 0;
+		box-sizing: border-box;
+	}
+
+	body {
+		font-family: var(--font-family);
+		font-size: 17px;
+		line-height: 1.6;
+		color: var(--color-text);
+		background: var(--color-bg);
+		-webkit-font-smoothing: antialiased;
+		-moz-osx-font-smoothing: grayscale;
+	}
+
+	.container {
+		max-width: 980px;
+		margin: 0 auto;
+		padding: 0 var(--spacing-md);
+	}
+
+	/* Header */
+	.header {
+		position: fixed;
+		top: 0;
+		left: 0;
+		right: 0;
+		z-index: 100;
+		background: rgba(255, 255, 255, 0.8);
+		backdrop-filter: blur(20px);
+		border-bottom: 1px solid var(--color-border);
+	}
+
+	.header-content {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		height: 52px;
+	}
+
+	.logo {
+		display: flex;
+		align-items: center;
+		gap: var(--spacing-xs);
+		color: var(--color-text);
+		font-weight: var(--font-weight-semibold);
+		font-size: 21px;
+	}
+
+	.logo svg {
+		color: var(--color-text);
+	}
+
+	.nav {
+		display: flex;
+		gap: var(--spacing-md);
+	}
+
+	.nav-link {
+		color: var(--color-text-secondary);
+		text-decoration: none;
+		font-size: 12px;
+		font-weight: var(--font-weight-medium);
+		transition: var(--transition);
+	}
+
+	.nav-link:hover {
+		color: var(--color-text);
+	}
+
+	/* Hero Section */
+	.hero {
+		padding: var(--spacing-2xl) 0;
+		min-height: 90vh;
+		display: flex;
+		align-items: center;
+	}
+
+	.hero-content {
+		max-width: 680px;
+	}
+
+	.hero-title {
+		font-size: 72px;
+		line-height: 1.05;
+		font-weight: var(--font-weight-light);
+		letter-spacing: -0.015em;
+		margin-bottom: var(--spacing-md);
+		color: var(--color-text);
+	}
+
+	.hero-subtitle {
+		font-size: 24px;
+		line-height: 1.4;
+		color: var(--color-text-secondary);
+		font-weight: var(--font-weight-light);
+		margin-bottom: var(--spacing-lg);
+		max-width: 480px;
+	}
+
+	.hero-cta {
+		display: flex;
+		gap: var(--spacing-sm);
+	}
+
+	.button {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		padding: 12px 24px;
+		border-radius: 980px;
+		font-size: 17px;
+		font-weight: var(--font-weight-medium);
+		text-decoration: none;
+		transition: var(--transition);
+		border: none;
+		cursor: pointer;
+	}
+
+	.button-primary {
+		background: var(--color-accent);
+		color: #ffffff;
+	}
+
+	.button-primary:hover {
+		background: var(--color-accent-hover);
+	}
+
+	.button-secondary {
+		background: transparent;
+		color: var(--color-accent);
+		border: 1px solid var(--color-accent);
+	}
+
+	.button-secondary:hover {
+		background: rgba(0, 102, 204, 0.1);
+	}
+
+	/* Apps Section */
+	.apps-section {
+		padding: var(--spacing-2xl) 0;
+	}
+
+	.apps-grid {
+		display: flex;
+		flex-direction: column;
+		gap: var(--spacing-xl);
+	}
+
+	.app-item {
+		display: grid;
+		grid-template-columns: auto 1fr;
+		gap: var(--spacing-md);
+		align-items: start;
+	}
+
+	.app-number {
+		font-size: 48px;
+		line-height: 1;
+		font-weight: var(--font-weight-light);
+		color: var(--color-text-secondary);
+	}
+
+	.app-content {
+		display: flex;
+		flex-direction: column;
+		gap: var(--spacing-xs);
+	}
+
+	.app-title {
+		font-size: 40px;
+		line-height: 1.1;
+		font-weight: var(--font-weight-light);
+		letter-spacing: -0.01em;
+	}
+
+	.app-description {
+		font-size: 19px;
+		line-height: 1.5;
+		color: var(--color-text-secondary);
+		font-weight: var(--font-weight-light);
+		max-width: 520px;
+	}
+
+	.app-link {
+		color: var(--color-accent);
+		text-decoration: none;
+		font-size: 17px;
+		font-weight: var(--font-weight-medium);
+		align-self: flex-start;
+		transition: var(--transition);
+	}
+
+	.app-link:hover {
+		color: var(--color-accent-hover);
+	}
+
+	/* Philosophy Section */
+	.philosophy-section {
+		padding: var(--spacing-2xl) 0;
+	}
+
+	.philosophy-content {
+		max-width: 680px;
+	}
+
+	.philosophy-title {
+		font-size: 56px;
+		line-height: 1.1;
+		font-weight: var(--font-weight-light);
+		letter-spacing: -0.01em;
+		margin-bottom: var(--spacing-lg);
+	}
+
+	.philosophy-list {
+		display: flex;
+		flex-direction: column;
+		gap: var(--spacing-lg);
+	}
+
+	.philosophy-item h3 {
+		font-size: 28px;
+		line-height: 1.2;
+		font-weight: var(--font-weight-regular);
+		margin-bottom: var(--spacing-xs);
+	}
+
+	.philosophy-item p {
+		font-size: 19px;
+		line-height: 1.5;
+		color: var(--color-text-secondary);
+		font-weight: var(--font-weight-light);
+	}
+
+	/* Footer */
+	.footer {
+		padding: var(--spacing-lg) 0;
+		border-top: 1px solid var(--color-border);
+	}
+
+	.footer-content {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+	}
+
+	.footer-logo svg {
+		color: var(--color-text-secondary);
+	}
+
+	.footer-text {
+		font-size: 12px;
+		color: var(--color-text-secondary);
+		font-weight: var(--font-weight-regular);
+	}
+
+	/* Responsive */
+	@media (max-width: 768px) {
+		.hero-title {
+			font-size: 48px;
+		}
+
+		.hero-subtitle {
+			font-size: 19px;
+		}
+
+		.app-number {
+			font-size: 32px;
+		}
+
+		.app-title {
+			font-size: 28px;
+		}
+
+		.app-description {
+			font-size: 17px;
+		}
+
+		.philosophy-title {
+			font-size: 40px;
+		}
+
+		.philosophy-item h3 {
+			font-size: 21px;
+		}
+
+		.nav {
+			gap: var(--spacing-sm);
+		}
+	}
+</style>
